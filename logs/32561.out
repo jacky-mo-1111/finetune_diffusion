@@ -1,0 +1,60 @@
+[Sun Sep 28 17:22:23 UTC 2025] Allocated node: compute-264
+[Sun Sep 28 17:22:23 UTC 2025] SLURM job id: 32561
+[Sun Sep 28 17:22:29 UTC 2025] Starting vLLM on GPUs 0-3...
+[Sun Sep 28 17:22:29 UTC 2025] vLLM PID: 1511450
+[Sun Sep 28 17:22:29 UTC 2025] Waiting for vLLM to be ready on :8000 ...
+[Sun Sep 28 17:25:44 UTC 2025] vLLM is up.
+[Sun Sep 28 17:25:47 UTC 2025] Starting optimizing on GPUs 4-7...
+[start] From random noise (seed=42) -> /data/wenjie_jacky_mo/finetune_flux/latent_opt/step_0000.png
+iter 1/50 | task=0.042677 pref_logp=-0.074056 total=0.116733 | elapsed=110.5s eta=5413.0s
+iter 2/50 | task=0.042210 pref_logp=-0.091855 total=0.134065 | elapsed=225.6s eta=5415.6s
+iter 3/50 | task=0.042549 pref_logp=-0.060128 total=0.102677 | elapsed=341.6s eta=5352.1s
+iter 4/50 | task=0.042559 pref_logp=-0.090412 total=0.132971 | elapsed=453.0s eta=5210.1s
+iter 5/50 | task=0.042729 pref_logp=-0.077815 total=0.120543 | elapsed=563.2s eta=5068.8s
+iter 6/50 | task=0.042542 pref_logp=-0.086041 total=0.128584 | elapsed=674.9s eta=4949.0s
+iter 7/50 | task=0.042541 pref_logp=-0.085194 total=0.127736 | elapsed=787.1s eta=4835.1s
+iter 8/50 | task=0.042518 pref_logp=-0.106145 total=0.148663 | elapsed=900.8s eta=4729.0s
+iter 9/50 | task=0.042399 pref_logp=-0.093705 total=0.136104 | elapsed=1009.9s eta=4600.6s
+iter 10/50 | task=0.042277 pref_logp=-0.076710 total=0.118987 | elapsed=1123.5s eta=4494.2s
+iter 11/50 | task=0.042532 pref_logp=-0.098986 total=0.141518 | elapsed=1236.6s eta=4384.2s
+iter 12/50 | task=0.042411 pref_logp=-0.095760 total=0.138171 | elapsed=1349.5s eta=4273.3s
+iter 13/50 | task=0.042289 pref_logp=-0.088445 total=0.130734 | elapsed=1462.7s eta=4162.9s
+iter 14/50 | task=0.042772 pref_logp=-0.085166 total=0.127938 | elapsed=1575.2s eta=4050.4s
+iter 15/50 | task=0.042429 pref_logp=-0.093602 total=0.136030 | elapsed=1688.4s eta=3939.6s
+iter 16/50 | task=0.042347 pref_logp=-0.093532 total=0.135879 | elapsed=1802.3s eta=3829.8s
+iter 17/50 | task=0.042700 pref_logp=-0.083388 total=0.126087 | elapsed=1915.6s eta=3718.5s
+iter 18/50 | task=0.042478 pref_logp=-0.069771 total=0.112249 | elapsed=2021.9s eta=3594.4s
+iter 19/50 | task=0.042243 pref_logp=-0.075515 total=0.117758 | elapsed=2135.6s eta=3484.3s
+iter 20/50 | task=0.042181 pref_logp=-0.106214 total=0.148395 | elapsed=2249.8s eta=3374.7s
+iter 21/50 | task=0.042410 pref_logp=-0.077238 total=0.119648 | elapsed=2358.2s eta=3256.5s
+iter 22/50 | task=0.042430 pref_logp=-0.077517 total=0.119947 | elapsed=2473.3s eta=3147.8s
+iter 23/50 | task=0.042334 pref_logp=-0.083681 total=0.126016 | elapsed=2582.3s eta=3031.4s
+iter 24/50 | task=0.042581 pref_logp=-0.084897 total=0.127478 | elapsed=2695.7s eta=2920.4s
+iter 25/50 | task=0.042334 pref_logp=-0.086568 total=0.128901 | elapsed=2803.0s eta=2803.0s
+iter 26/50 | task=0.042278 pref_logp=-0.095817 total=0.138095 | elapsed=2913.9s eta=2689.7s
+iter 27/50 | task=0.042413 pref_logp=-0.085321 total=0.127734 | elapsed=3027.8s eta=2579.3s
+iter 28/50 | task=0.042336 pref_logp=-0.114803 total=0.157139 | elapsed=3141.4s eta=2468.2s
+iter 29/50 | task=0.042447 pref_logp=-0.117170 total=0.159617 | elapsed=3255.1s eta=2357.1s
+iter 30/50 | task=0.042310 pref_logp=-0.074158 total=0.116468 | elapsed=3368.7s eta=2245.8s
+iter 31/50 | task=0.042427 pref_logp=-0.088524 total=0.130951 | elapsed=3483.6s eta=2135.1s
+iter 32/50 | task=0.042737 pref_logp=-0.088209 total=0.130946 | elapsed=3596.2s eta=2022.9s
+iter 33/50 | task=0.042558 pref_logp=-0.094270 total=0.136828 | elapsed=3710.0s eta=1911.2s
+iter 34/50 | task=0.042704 pref_logp=-0.103866 total=0.146569 | elapsed=3823.4s eta=1799.2s
+iter 35/50 | task=0.042820 pref_logp=-0.081312 total=0.124132 | elapsed=3935.4s eta=1686.6s
+iter 36/50 | task=0.042575 pref_logp=-0.092551 total=0.135126 | elapsed=4049.4s eta=1574.8s
+iter 37/50 | task=0.042621 pref_logp=-0.080608 total=0.123229 | elapsed=4162.8s eta=1462.6s
+iter 38/50 | task=0.042461 pref_logp=-0.069240 total=0.111701 | elapsed=4274.0s eta=1349.7s
+iter 39/50 | task=0.042396 pref_logp=-0.077315 total=0.119711 | elapsed=4388.0s eta=1237.7s
+iter 40/50 | task=0.042336 pref_logp=-0.087186 total=0.129523 | elapsed=4503.3s eta=1125.8s
+iter 41/50 | task=0.042445 pref_logp=-0.097843 total=0.140287 | elapsed=4616.1s eta=1013.3s
+iter 42/50 | task=0.042500 pref_logp=-0.082318 total=0.124818 | elapsed=4720.3s eta=899.1s
+iter 43/50 | task=0.042576 pref_logp=-0.081724 total=0.124300 | elapsed=4834.3s eta=787.0s
+iter 44/50 | task=0.042439 pref_logp=-0.081729 total=0.124169 | elapsed=4945.9s eta=674.4s
+iter 45/50 | task=0.042403 pref_logp=-0.087104 total=0.129508 | elapsed=5057.5s eta=561.9s
+iter 46/50 | task=0.042321 pref_logp=-0.098672 total=0.140993 | elapsed=5168.9s eta=449.5s
+iter 47/50 | task=0.042283 pref_logp=-0.092061 total=0.134344 | elapsed=5279.8s eta=337.0s
+iter 48/50 | task=0.042761 pref_logp=-0.084219 total=0.126980 | elapsed=5390.1s eta=224.6s
+iter 49/50 | task=0.042683 pref_logp=-0.109625 total=0.152308 | elapsed=5495.9s eta=112.2s
+iter 50/50 | task=0.042577 pref_logp=-0.095765 total=0.138342 | elapsed=5603.2s eta=0.0s
+[Sun Sep 28 19:00:06 UTC 2025] optimizing finished.
+[Sun Sep 28 19:00:06 UTC 2025] Cleaning up vLLM (PID 1511450)

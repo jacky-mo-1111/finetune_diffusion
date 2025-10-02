@@ -1,0 +1,17 @@
+[Mon Sep 29 02:44:19 UTC 2025] Allocated node: compute-317
+[Mon Sep 29 02:44:19 UTC 2025] SLURM job id: 32586
+[Mon Sep 29 02:44:25 UTC 2025] Starting vLLM on GPUs 0-3...
+[Mon Sep 29 02:44:25 UTC 2025] vLLM PID: 2680805
+[Mon Sep 29 02:44:25 UTC 2025] Waiting for vLLM to be ready on :8000 ...
+[Mon Sep 29 02:47:55 UTC 2025] vLLM is up.
+[Mon Sep 29 02:47:58 UTC 2025] Starting optimizing on GPUs 4-7...
+[start] From random noise (seed=42) -> /data/wenjie_jacky_mo/finetune_flux/latent_opt/optimize_with_high_guidance/step_0000.png
+iter 1/50 | task=0.042196 pref_logp=-2.065471 total=4.173137 | elapsed=580.3s eta=28436.0s
+iter 2/50 | task=0.042154 pref_logp=-2.099826 total=4.241805 | elapsed=1153.1s eta=27675.5s
+iter 3/50 | task=0.042044 pref_logp=-2.066902 total=4.175849 | elapsed=1733.9s eta=27164.2s
+iter 4/50 | task=0.042071 pref_logp=-2.263476 total=4.569024 | elapsed=2321.3s eta=26694.9s
+iter 5/50 | task=0.041977 pref_logp=-1.991815 total=4.025606 | elapsed=2920.7s eta=26286.2s
+iter 6/50 | task=0.041858 pref_logp=-2.027597 total=4.097052 | elapsed=3517.1s eta=25791.9s
+iter 7/50 | task=0.041914 pref_logp=-2.096186 total=4.234287 | elapsed=4113.3s eta=25267.3s
+iter 8/50 | task=0.041964 pref_logp=-2.323856 total=4.689676 | elapsed=4702.7s eta=24689.1s
+[Mon Sep 29 04:17:10 UTC 2025] Cleaning up vLLM (PID 2680805)

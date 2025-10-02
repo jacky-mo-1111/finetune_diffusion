@@ -1,0 +1,16 @@
+python optimize_latent_hybrid.py \
+  --model-id black-forest-labs/FLUX.1-dev \
+  --height 256 --width 256 \
+  --num-inference-steps 30 \
+  --iters 50 --lr 1e-1 --seed 42 \
+  --target-mean 0.5 \
+  --reg-weight 0.5 \
+  --llm-base-url http://localhost:8000/v1 \
+  --llm-api-key sk-xxx \
+  --llm-model /data/wenjie_jacky_mo/models/Qwen2.5-VL-72B-Instruct \
+  --ref-a /data/wenjie_jacky_mo/flux/outputs/425.jpg \
+  --ref-b /data/wenjie_jacky_mo/flux/outputs/375.jpg \
+  --ref-c /data/wenjie_jacky_mo/flux/outputs/371.jpg \
+  --nes-sigma 0.05 --nes-samples 4 \
+  --save-every 5 \
+  --save-dir /data/wenjie_jacky_mo/finetune_flux/latent_opt
